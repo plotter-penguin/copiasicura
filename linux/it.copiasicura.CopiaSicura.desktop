@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=CopiaSicura
+GenericName=Copia e aggiorna cartelle
+Comment=Copia e aggiorna una cartella senza cancellare nulla
+Exec=copiasicura
+Icon=it.copiasicura.CopiaSicura
+Terminal=false
+Categories=Utility;Archiving;
+Keywords=copia;backup;cartelle;usb;sincronizza;
+StartupNotify=true
